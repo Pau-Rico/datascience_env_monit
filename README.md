@@ -4,6 +4,9 @@ This project bootstraps a synthetic two-year daily GPP series and prints its
 mean and 95% confidence interval. The Python script runs locally; a cluster
 account is not needed for this fallback.
 
+Pull-test note: changes committed from another checkout can be brought in with
+`git pull`.
+
 ## Run
 
 From the project folder in PowerShell:
