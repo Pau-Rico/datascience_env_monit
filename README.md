@@ -26,3 +26,5 @@ Omit `200` to use the script's default of 5,000 resamples.
 ## Author
 
 Pau-Rico
+
+Pau-Rico - 2026-12-04
